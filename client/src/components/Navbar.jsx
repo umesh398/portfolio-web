@@ -67,7 +67,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">
         <a href="#home" onClick={(e) => scrollToSection(e, '#home')} className="text-2xl font-heading font-bold gradient-text z-50">
-          US.
+          UMESH SULPI
         </a>
 
         {/* Desktop Nav */}
